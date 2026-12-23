@@ -1,6 +1,6 @@
 # Hi, I'm Sumeet Hibare 👋
 
-I build web products, mobile apps, and creative hardware/software projects.
+I build !
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0e75b6?style=flat&logo=vercel&logoColor=white)](https://hellosumeet.vercel.app/) [![Email](https://img.shields.io/badge/Email-Reach%20out-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:theforeverfella@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-sumeethibare-181717?style=flat&logo=github)](https://github.com/sumeethibare)
 
