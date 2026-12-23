@@ -15,9 +15,9 @@ I build web products, mobile apps, and creative hardware/software projects.
 ## Repository portfolio
 
 <!-- REPO_COUNTS:START -->
-![Total repositories](https://img.shields.io/badge/total%20repositories-57-181717) ![Public repositories](https://img.shields.io/badge/public%20repositories-33-0e75b6) ![Private repositories](https://img.shields.io/badge/private%20repositories-24-blue)
+![Total repositories](https://img.shields.io/badge/total%20repositories-33-181717) ![Public repositories](https://img.shields.io/badge/public%20repositories-33-0e75b6) ![Private repositories](https://img.shields.io/badge/private%20repositories-0-blue)
 
-**57 repositories total:** 33 public and 24 private. [View public repositories](https://github.com/sumeethibare?tab=repositories)
+**33 repositories total:** 33 public and 0 private. [View public repositories](https://github.com/sumeethibare?tab=repositories)
 <!-- REPO_COUNTS:END -->
 
 ## Languages across public and private repositories
@@ -38,24 +38,21 @@ GitHub detects these languages and file types across the full repository invento
 | Area | Language / file type | Repositories |
 | --- | --- | ---: |
 | Mobile development | Kotlin | 3 |
-| Web and product development | PHP | 9 |
-| Web and product development | TypeScript | 28 |
-| Web and product development | CSS | 41 |
-| Web and product development | JavaScript | 41 |
-| Web and product development | SCSS | 2 |
-| Web and product development | HTML | 12 |
+| Web and product development | CSS | 20 |
+| Web and product development | JavaScript | 22 |
+| Web and product development | TypeScript | 9 |
 | Other detected formats | Rich Text Format | 1 |
+| Web and product development | HTML | 8 |
+| Web and product development | PHP | 4 |
 | Robotics and systems | C++ | 4 |
-| Web and product development | Hack | 7 |
-| AI and scripting | Python | 2 |
-| AI and scripting | Shell | 4 |
-| Mobile development | Java | 2 |
+| AI and scripting | Python | 3 |
+| AI and scripting | Shell | 2 |
+| Web and product development | Hack | 2 |
+| Mobile development | Java | 1 |
 | Robotics and systems | CMake | 1 |
 | Robotics and systems | C | 1 |
-| Other detected formats | Ruby | 2 |
 | Mobile development | AIDL | 1 |
-| Other detected formats | Batchfile | 2 |
-| Other detected formats | Dockerfile | 1 |
+| Other detected formats | Batchfile | 1 |
 | Other detected formats | Standard ML | 1 |
 
 </details>
