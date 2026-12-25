@@ -8,46 +8,16 @@ I build fast. I build with purpose. I turn complex ideas into simple, impactful 
 
 <!-- REPO_COUNTS:START -->
 ![Total repositories](https://img.shields.io/badge/total%20repositories-43-181717)
-
-**43 repositories total**, including public and private repositories. [View public repositories](https://github.com/sumeethibare?tab=repositories)
 <!-- REPO_COUNTS:END -->
 
 <!-- REPO_LANGUAGES:START -->
-<p align="center">
+<p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
     <img src="assets/languages-light.svg" alt="Languages chart" width="700">
   </picture>
 </p>
 
-<details>
-<summary><b>View full table</b></summary>
-
-| Area | Language / file type | Repositories |
-| --- | --- | ---: |
-| Mobile development | Kotlin | 3 |
-| Web and product development | CSS | 21 |
-| Web and product development | TypeScript | 18 |
-| Web and product development | JavaScript | 23 |
-| Other detected formats | Rich Text Format | 1 |
-| Web and product development | HTML | 8 |
-| Web and product development | PHP | 4 |
-| Robotics and systems | C++ | 4 |
-| AI and scripting | Python | 3 |
-| AI and scripting | Shell | 2 |
-| Web and product development | Hack | 2 |
-| Mobile development | Java | 1 |
-| Robotics and systems | CMake | 1 |
-| Robotics and systems | C | 1 |
-| Mobile development | AIDL | 1 |
-| Other detected formats | Batchfile | 1 |
-| Other detected formats | Standard ML | 1 |
-
-</details>
-<!-- REPO_LANGUAGES:END -->
-
-### npm packages
+### my opensource npm packages
 
 [deadlink-check](https://www.npmjs.com/package/deadlink-check) · [docdraft](https://www.npmjs.com/package/docdraft) · [hydration-hint](https://www.npmjs.com/package/hydration-hint) · [motion-engine](https://www.npmjs.com/package/motion-engine) · [netbeacon](https://www.npmjs.com/package/netbeacon) · [render-clue](https://www.npmjs.com/package/render-clue) · [tab-alert](https://www.npmjs.com/package/tab-alert) · [setchk-ip](https://www.npmjs.com/package/setchk-ip)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sumeethibare&show_icons=true&theme=tokyonight&hide_border=true)
