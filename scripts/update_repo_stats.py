@@ -153,17 +153,10 @@ def main():
         ),
         key=lambda row: (-language_bytes[row[0]], row[0].lower()),
     )
-    public = sum(not repo["private"] for repo in repos)
-    private = len(repos) - public
-
     counts = (
         f"![Total repositories](https://img.shields.io/badge/total%20repositories-"
-        f"{len(repos)}-181717) "
-        f"![Public repositories](https://img.shields.io/badge/public%20repositories-"
-        f"{public}-0e75b6) "
-        f"![Private repositories](https://img.shields.io/badge/private%20repositories-"
-        f"{private}-blue)\n\n"
-        f"**{len(repos)} repositories total:** {public} public and {private} private. "
+        f"{len(repos)}-181717)\n\n"
+        f"**{len(repos)} repositories total**, including public and private repositories. "
         f"[View public repositories](https://github.com/{OWNER}?tab=repositories)"
     )
     rows = [
@@ -206,8 +199,7 @@ def main():
             svg_chart(language_rows, theme), encoding="utf-8"
         )
     print(
-        f"Updated README for {len(repos)} repositories "
-        f"({public} public, {private} private), "
+        f"Updated README for {len(repos)} repositories, "
         f"including {len(language_rows)} detected languages."
     )
 
